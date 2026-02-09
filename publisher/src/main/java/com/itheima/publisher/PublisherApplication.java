@@ -14,8 +14,8 @@ public class PublisherApplication {
 
     @Bean
     public MessageConverter messageConverter() {
-        Jackson2JsonMessageConverter eee = new Jackson2JsonMessageConverter();
-        eee.setCreateMessageIds(true);
-        return eee;
+        Jackson2JsonMessageConverter fff = new Jackson2JsonMessageConverter();
+        fff.setCreateMessageIds(true);
+        return fff;
     }
 }
